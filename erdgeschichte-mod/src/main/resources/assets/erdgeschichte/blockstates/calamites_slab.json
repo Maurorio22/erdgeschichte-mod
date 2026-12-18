@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "erdgeschichte:block/calamites_slab"
+    },
+    "type=top": {
+      "model": "erdgeschichte:block/calamites_slab_top"
+    },
+    "type=double": {
+      "model": "erdgeschichte:block/calamites_planks"
+    }
+  }
+}

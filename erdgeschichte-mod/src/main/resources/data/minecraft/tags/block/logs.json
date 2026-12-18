@@ -3,6 +3,15 @@
   "values": [
     "erdgeschichte:sigillaria_log",
     "erdgeschichte:lepidodendron_log",
-    "erdgeschichte:calamites_stem"
+    "erdgeschichte:calamites_stem",
+    "erdgeschichte:stripped_sigillaria_log",
+    "erdgeschichte:sigillaria_wood",
+    "erdgeschichte:stripped_sigillaria_wood",
+    "erdgeschichte:stripped_lepidodendron_log",
+    "erdgeschichte:lepidodendron_wood",
+    "erdgeschichte:stripped_lepidodendron_wood",
+    "erdgeschichte:stripped_calamites_stem",
+    "erdgeschichte:calamites_wood",
+    "erdgeschichte:stripped_calamites_wood"
   ]
 }

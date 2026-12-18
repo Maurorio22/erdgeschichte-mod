@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "erdgeschichte:calamites_planks"
+    }
+  },
+  "result": {
+    "id": "erdgeschichte:calamites_slab",
+    "count": 6
+  },
+  "group": "wooden_slab"
+}

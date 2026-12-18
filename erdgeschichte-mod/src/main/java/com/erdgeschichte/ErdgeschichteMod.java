@@ -13,6 +13,7 @@ public class ErdgeschichteMod implements ModInitializer {
     @Override
     public void onInitialize() {
         ModBlocks.register();
+        ModItems.register();
         ModFeatures.register();
     }
 }

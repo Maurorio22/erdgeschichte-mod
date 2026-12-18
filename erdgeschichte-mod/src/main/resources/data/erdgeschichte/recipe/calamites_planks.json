@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "erdgeschichte:calamites_logs"
+    }
+  ],
+  "result": {
+    "id": "erdgeschichte:calamites_planks",
+    "count": 4
+  }
+}

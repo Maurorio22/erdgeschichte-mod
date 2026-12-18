@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "erdgeschichte:lepidodendron_planks"
+    }
+  },
+  "result": {
+    "id": "erdgeschichte:lepidodendron_slab",
+    "count": 6
+  },
+  "group": "wooden_slab"
+}

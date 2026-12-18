@@ -58,7 +58,7 @@ public class LepidodendronFeature extends Feature<NoneFeatureConfiguration> {
             BlockPos next = p.above();
             if (i % 2 == 1) next = next.offset(d[0], 0, d[1]);
             // Nicht einmal lesen, wenn der nächste Block außerhalb des Ursprungschunks liegt.
-            if (!TreeUtil.isInsideOriginChunk(next, origin)
+            if (!TreeUtil.isInsideOriginChunk(level, next, origin)
                     || !TreeUtil.isFree(level, next, origin)) break;
             p = next;
             TreeUtil.log(level, p, log, origin);

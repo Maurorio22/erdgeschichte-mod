@@ -79,18 +79,18 @@
   },
   "spawn_costs": {},
   "carvers": {
-  "air": [
-    "minecraft:cave",
-    "minecraft:cave_extra_underground",
-    "minecraft:canyon"
-  ]
-},
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
   "features": [
     [],
     [
-    "erdgeschichte:peat_pool",
-    "minecraft:lake_lava_underground",
-    "minecraft:lake_lava_surface"
+      "erdgeschichte:peat_pool",
+      "minecraft:lake_lava_underground",
+      "minecraft:lake_lava_surface"
     ],
     [
       "minecraft:amethyst_geode"
@@ -115,7 +115,9 @@
       "minecraft:ore_diamond",
       "minecraft:ore_lapis",
       "minecraft:ore_copper",
-      "minecraft:ore_clay"
+      "minecraft:ore_clay",
+      "erdgeschichte:anthracite_ore",
+      "erdgeschichte:fossil_shale"
     ],
     [],
     [
@@ -130,7 +132,9 @@
       "minecraft:patch_grass_normal",
       "minecraft:patch_waterlily",
       "minecraft:brown_mushroom_swamp",
-      "minecraft:red_mushroom_swamp"
+      "minecraft:red_mushroom_swamp",
+      "erdgeschichte:horsetail_patch",
+      "erdgeschichte:seed_fern_patch"
     ],
     [
       "minecraft:freeze_top_layer"

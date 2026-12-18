@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "textures": {
+    "top": "erdgeschichte:block/sigillaria_door_top",
+    "bottom": "erdgeschichte:block/sigillaria_door_bottom"
+  }
+}

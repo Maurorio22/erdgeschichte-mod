@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "erdgeschichte:block/stripped_sigillaria_log",
+    "side": "erdgeschichte:block/stripped_sigillaria_log"
+  }
+}

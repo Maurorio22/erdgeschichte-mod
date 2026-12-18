@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    {
+      "item": "erdgeschichte:calamites_planks"
+    }
+  ],
+  "result": {
+    "id": "erdgeschichte:calamites_button",
+    "count": 1
+  }
+}

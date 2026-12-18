@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "erdgeschichte:sigillaria_fence_gate",
+    "erdgeschichte:lepidodendron_fence_gate",
+    "erdgeschichte:calamites_fence_gate"
+  ]
+}
