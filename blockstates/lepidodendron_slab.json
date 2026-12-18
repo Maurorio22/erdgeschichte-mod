@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "erdgeschichte:block/lepidodendron_slab"
+    },
+    "type=top": {
+      "model": "erdgeschichte:block/lepidodendron_slab_top"
+    },
+    "type=double": {
+      "model": "erdgeschichte:block/lepidodendron_planks"
+    }
+  }
+}
