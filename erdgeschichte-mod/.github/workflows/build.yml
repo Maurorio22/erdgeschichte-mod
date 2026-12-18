@@ -29,11 +29,11 @@ jobs:
           gradle-version: '8.10.2'
 
       - name: Mod kompilieren
-        run: gradle build
+        run: gradle -p erdgeschichte-mod build
 
       - name: JAR bereitstellen
         uses: actions/upload-artifact@v4
         with:
           name: erdgeschichte-mod
-          path: build/libs/*.jar
+          path: erdgeschichte-mod/build/libs/*.jar
           if-no-files-found: error
