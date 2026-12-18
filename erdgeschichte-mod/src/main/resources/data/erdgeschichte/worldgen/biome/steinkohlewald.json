@@ -88,9 +88,7 @@
   "features": [
     [],
     [
-      "erdgeschichte:peat_pool",
-      "minecraft:lake_lava_underground",
-      "minecraft:lake_lava_surface"
+      "erdgeschichte:peat_pool"
     ],
     [
       "minecraft:amethyst_geode"
