@@ -79,17 +79,11 @@
   },
   "spawn_costs": {},
   "carvers": {
-  "air": {
-    "minecraft:cave": {
-      "type": "minecraft:cave"
-    },
-    "minecraft:cave_extra_underground": {
-      "type": "minecraft:cave_extra_underground"
-    },
-    "minecraft:canyon": {
-      "type": "minecraft:canyon"
-    }
-  }
+  "air": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ]
 }
   "features": [
     [],
