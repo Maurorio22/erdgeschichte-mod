@@ -46,6 +46,7 @@ public class LepidodendronFeature extends Feature<NoneFeatureConfiguration> {
         for (BlockPos tip : tips) {
             crown(level, tip, origin);
         }
+        TreeUtil.rootSoil(level, origin);
         return true;
     }
 

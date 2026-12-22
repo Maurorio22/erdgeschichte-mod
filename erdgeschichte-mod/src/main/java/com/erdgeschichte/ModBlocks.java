@@ -54,6 +54,7 @@ public final class ModBlocks {
     public static final Block SEED_FERN_LOG = pillar("seed_fern_log");
     public static final Block PSARONIUS_LOG = pillar("psaronius_log");
     public static final Block CORDAITES_LOG = pillar("cordaites_log");
+    public static final Block GLOSSOPTERIS_LOG = pillar("glossopteris_log");
 
     // ---- Blätter
     public static final Block SIGILLARIA_LEAVES = leaves("sigillaria_leaves");
@@ -62,6 +63,7 @@ public final class ModBlocks {
     public static final Block SEED_FERN_LEAVES = leaves("seed_fern_leaves");
     public static final Block PSARONIUS_LEAVES = leaves("psaronius_leaves");
     public static final Block CORDAITES_LEAVES = leaves("cordaites_leaves");
+    public static final Block GLOSSOPTERIS_LEAVES = leaves("glossopteris_leaves");
 
     // ---- Setzlinge
     public static final Block SIGILLARIA_SAPLING = sapling("sigillaria");
@@ -70,6 +72,7 @@ public final class ModBlocks {
     public static final Block SEED_FERN_SAPLING = sapling("seed_fern");
     public static final Block PSARONIUS_SAPLING = sapling("psaronius");
     public static final Block CORDAITES_SAPLING = sapling("cordaites");
+    public static final Block GLOSSOPTERIS_SAPLING = sapling("glossopteris");
 
     // ---- Holzsets (Bretter, Treppen, Stufen, Zäune, Türen ...)
     public static final WoodSet SIGILLARIA = wood("sigillaria", "sigillaria_log", SIGILLARIA_LOG);
@@ -199,7 +202,7 @@ public final class ModBlocks {
             for (Block b : new Block[]{s.log(), s.strippedLog(), s.wood(), s.strippedWood()}) flam.add(b, 5, 5);
             for (Block b : new Block[]{s.planks(), s.slab(), s.stairs(), s.fence(), s.fenceGate()}) flam.add(b, 5, 20);
         }
-        for (Block b : new Block[]{SEED_FERN_LOG, PSARONIUS_LOG, CORDAITES_LOG}) flam.add(b, 5, 5);
+        for (Block b : new Block[]{SEED_FERN_LOG, PSARONIUS_LOG, CORDAITES_LOG, GLOSSOPTERIS_LOG}) flam.add(b, 5, 5);
         for (Block b : ALL_LEAVES) {
             flam.add(b, 30, 60);
             CompostingChanceRegistry.INSTANCE.add(b, 0.3f);

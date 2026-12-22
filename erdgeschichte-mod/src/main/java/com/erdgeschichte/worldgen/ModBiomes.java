@@ -11,6 +11,7 @@ public final class ModBiomes {
     public static final ResourceKey<Biome> KARBON_KUESTENEBENE = key("karbon_kuestenebene");
     public static final ResourceKey<Biome> KARBON_GEBIRGSRAND = key("karbon_gebirgsrand");
     public static final ResourceKey<Biome> KARBON_EISRAND = key("karbon_eisrand");
+    public static final ResourceKey<Biome> KARBON_TROCKENLAND = key("karbon_trockenland");
 
     private ModBiomes() {}
 

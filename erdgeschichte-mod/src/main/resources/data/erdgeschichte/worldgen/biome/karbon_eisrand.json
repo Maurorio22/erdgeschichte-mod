@@ -95,7 +95,8 @@
       "minecraft:spring_lava"
     ],
     [
-      "erdgeschichte:cordaites_trees_sparse"
+      "erdgeschichte:cordaites_trees_sparse",
+      "erdgeschichte:glossopteris_trees_sparse"
     ],
     [
       "minecraft:freeze_top_layer"

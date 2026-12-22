@@ -41,6 +41,18 @@
         "weight": 25,
         "minCount": 8,
         "maxCount": 8
+      },
+      {
+        "type": "erdgeschichte:trilobite",
+        "weight": 22,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "erdgeschichte:orthoceras",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 3
       }
     ],
     "misc": [],

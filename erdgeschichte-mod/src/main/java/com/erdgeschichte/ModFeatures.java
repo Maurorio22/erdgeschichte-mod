@@ -3,6 +3,7 @@ package com.erdgeschichte;
 import com.erdgeschichte.worldgen.feature.CalamitesFeature;
 import com.erdgeschichte.worldgen.feature.CordaitesFeature;
 import com.erdgeschichte.worldgen.feature.CyclothemFeature;
+import com.erdgeschichte.worldgen.feature.GlossopterisFeature;
 import com.erdgeschichte.worldgen.feature.PsaroniusFeature;
 import com.erdgeschichte.worldgen.feature.LepidodendronFeature;
 import com.erdgeschichte.worldgen.feature.SeedFernTreeFeature;
@@ -18,6 +19,7 @@ public final class ModFeatures {
     public static final Feature<?> SEED_FERN = register("seed_fern", new SeedFernTreeFeature());
     public static final Feature<?> PSARONIUS = register("psaronius", new PsaroniusFeature());
     public static final Feature<?> CORDAITES = register("cordaites", new CordaitesFeature());
+    public static final Feature<?> GLOSSOPTERIS = register("glossopteris", new GlossopterisFeature());
     public static final Feature<?> CYCLOTHEM = register("cyclothem", new CyclothemFeature(false));
     public static final Feature<?> MARINE_CYCLOTHEM = register("marine_cyclothem", new CyclothemFeature(true));
 

@@ -9,7 +9,7 @@ To download it: open the repository's **Actions** tab, select the successful **B
 
 The artifact is a ZIP containing the built JAR(s). Extract it and place the mod JAR in the Minecraft `mods` folder alongside Fabric API and the compatible Fabric version of TerraBlender.
 
-## Inhalt (Version 0.5.0)
+## Inhalt (Version 0.6.0)
 
 **Steinkohlewald (Karbon)** – ersetzt einen Teil der Vanilla-Sümpfe (TerraBlender).
 
@@ -50,6 +50,15 @@ The artifact is a ZIP containing the built JAR(s). Extract it and place the mod 
 - **Karbon-Dimension** (`erdgeschichte:karbon`): vanilla-Terrain mit den fünf Karbon-Biomen (Flachmeer, Küstenebene, Gebirgsrand, Eisrand, Steinkohlewald), keine Dörfer.
 - **Portal:** Rahmen aus Kohleblöcken (auch Steinkohle), innen 2x3 bis 21x21 wie beim Netherportal, Rechtsklick mit einer Uhr entzündet es.
   Gegenportal wird automatisch gesucht oder gebaut (Kohleblock-Rahmen auf Sandsteinplattform).
+
+## Neu in 0.6.0
+- **Dimension ohne Vanilla-Strukturen:** Die Dimension nutzt eigene Biom-Kopien (`worldgen/biome/dim/*.json`), die in keinem Struktur-Tag stehen.
+  Wer die Biome ändert, muss die Kopien mitpflegen (das Skript, mit dem sie erzeugt werden, kopiert 1:1).
+- **Wurzelboden** (Stigmaria-Horizont) liegt jetzt direkt unter der obersten Bodenschicht (Gras, Erde, Torf, Sand) im Umkreis von 2 Blöcken um jeden Baum
+  (`TreeUtil.rootSoil`), auch bei Bäumen, die aus Setzlingen wachsen.
+- **Flachmeer:** Trilobiten (Bodenbewohner) und Orthoceras (Nautiloide mit geradem Kegelgehäuse), beide mit Eimer und Spawn-Ei.
+- **Glossopteris** (Gondwana-Flora): Baum, Setzling, Blätter; im Eisrand und im Trockenland.
+- **Karbon-Trockenland:** ersetzt Savannen; trocken (kein Niederschlag), Grobkies/Rotsand-Flächen, Sandsteinausbisse, Totholz, spärliche Cordaites und Glossopteris.
 
 ## Hinweise
 - Türen/Tore/Knöpfe nutzen die Vanilla-Eiche als BlockSetType/WoodType (Sounds wie Eiche).

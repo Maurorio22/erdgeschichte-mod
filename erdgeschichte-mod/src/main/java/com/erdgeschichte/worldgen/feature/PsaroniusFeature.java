@@ -52,6 +52,7 @@ public class PsaroniusFeature extends Feature<NoneFeatureConfiguration> {
                 if (r2 >= 9 && r.nextBoolean()) leaf(level, o, top.offset(dx, dy - 1, dz));  // herabhängende Spitzen
             }
         }
+        TreeUtil.rootSoil(level, o);
         return true;
     }
 

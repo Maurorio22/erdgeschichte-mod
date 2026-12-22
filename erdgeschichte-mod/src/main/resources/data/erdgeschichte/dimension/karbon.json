@@ -7,7 +7,7 @@
       "type": "minecraft:multi_noise",
       "biomes": [
         {
-          "biome": "erdgeschichte:karbon_flachmeer",
+          "biome": "erdgeschichte:dim/flachmeer",
           "parameters": {
             "temperature": [
               -1.0,
@@ -37,7 +37,7 @@
           }
         },
         {
-          "biome": "erdgeschichte:karbon_eisrand",
+          "biome": "erdgeschichte:dim/eisrand",
           "parameters": {
             "temperature": [
               -1.0,
@@ -67,7 +67,7 @@
           }
         },
         {
-          "biome": "erdgeschichte:karbon_kuestenebene",
+          "biome": "erdgeschichte:dim/kuestenebene",
           "parameters": {
             "temperature": [
               -0.45,
@@ -97,7 +97,7 @@
           }
         },
         {
-          "biome": "erdgeschichte:karbon_gebirgsrand",
+          "biome": "erdgeschichte:dim/gebirgsrand",
           "parameters": {
             "temperature": [
               -0.45,
@@ -127,7 +127,7 @@
           }
         },
         {
-          "biome": "erdgeschichte:steinkohlewald",
+          "biome": "erdgeschichte:dim/trockenland",
           "parameters": {
             "temperature": [
               -0.45,
@@ -135,6 +135,36 @@
             ],
             "humidity": [
               -1.0,
+              -0.35
+            ],
+            "continentalness": [
+              0.03,
+              1.0
+            ],
+            "erosion": [
+              -0.2,
+              1.0
+            ],
+            "weirdness": [
+              -1.0,
+              1.0
+            ],
+            "depth": [
+              -2.0,
+              2.0
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "erdgeschichte:dim/steinkohlewald",
+          "parameters": {
+            "temperature": [
+              -0.45,
+              1.0
+            ],
+            "humidity": [
+              -0.35,
               1.0
             ],
             "continentalness": [

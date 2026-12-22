@@ -70,4 +70,25 @@ final class TreeUtil {
             level.setBlock(pos, block.defaultBlockState().setValue(LeavesBlock.PERSISTENT, true), 2);
         }
     }
+
+    /**
+     * Wurzelboden direkt unter der obersten Bodenschicht (Gras/Erde/Torf) im Umkreis von 2 Blöcken um den Stamm
+     * (Stigmaria-Wurzelhorizont, wie unter echten Karbon-Flözen).
+     */
+    static void rootSoil(LevelAccessor level, BlockPos origin) {
+        BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos();
+        for (int dx = -2; dx <= 2; dx++) {
+            for (int dz = -2; dz <= 2; dz++) {
+                if (dx * dx + dz * dz > 5) continue;
+                p.set(origin.getX() + dx, origin.getY() - 2, origin.getZ() + dz);
+                if (!isInsideOriginChunk(level, p, origin)) continue;
+                BlockState top = level.getBlockState(p.above());
+                if (!(top.is(BlockTags.DIRT) || top.is(BlockTags.SAND) || top.is(ModBlocks.PEAT))) continue;
+                BlockState s = level.getBlockState(p);
+                boolean replaceable = (s.is(BlockTags.DIRT) && !s.is(ModBlocks.PEAT)) || s.is(BlockTags.SAND)
+                        || s.is(Blocks.GRAVEL) || s.is(Blocks.CLAY) || s.is(BlockTags.BASE_STONE_OVERWORLD);
+                if (replaceable) level.setBlock(p, ModBlocks.ROOT_SOIL.defaultBlockState(), 2);
+            }
+        }
+    }
 }

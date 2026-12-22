@@ -31,6 +31,7 @@ public class KarbonRegion extends Region {
             builder.replaceBiome(Biomes.LUKEWARM_OCEAN, ModBiomes.KARBON_FLACHMEER);
             builder.replaceBiome(Biomes.WINDSWEPT_HILLS, ModBiomes.KARBON_GEBIRGSRAND);
             builder.replaceBiome(Biomes.SNOWY_PLAINS, ModBiomes.KARBON_EISRAND);
+            builder.replaceBiome(Biomes.SAVANNA, ModBiomes.KARBON_TROCKENLAND);
         });
     }
 }

@@ -86,5 +86,21 @@
   "biome.erdgeschichte.karbon_gebirgsrand": "Variscan Mountain Front",
   "biome.erdgeschichte.karbon_eisrand": "Gondwana Ice Margin",
   "block.erdgeschichte.karbon_portal": "Carboniferous Portal",
-  "item.erdgeschichte.geologist_hammer": "Geologist's Hammer"
+  "item.erdgeschichte.geologist_hammer": "Geologist's Hammer",
+  "block.erdgeschichte.glossopteris_log": "Glossopteris Trunk",
+  "block.erdgeschichte.glossopteris_leaves": "Glossopteris Foliage",
+  "block.erdgeschichte.glossopteris_sapling": "Glossopteris Sapling",
+  "entity.erdgeschichte.trilobite": "Trilobite",
+  "entity.erdgeschichte.orthoceras": "Orthoceras",
+  "item.erdgeschichte.trilobite_bucket": "Bucket of Trilobite",
+  "item.erdgeschichte.orthoceras_bucket": "Bucket of Orthoceras",
+  "item.erdgeschichte.trilobite_spawn_egg": "Trilobite Spawn Egg",
+  "item.erdgeschichte.orthoceras_spawn_egg": "Orthoceras Spawn Egg",
+  "biome.erdgeschichte.karbon_trockenland": "Carboniferous Dryland",
+  "biome.erdgeschichte.dim.steinkohlewald": "Coal Forest",
+  "biome.erdgeschichte.dim.flachmeer": "Carboniferous Shallow Sea",
+  "biome.erdgeschichte.dim.kuestenebene": "Carboniferous Coastal Plain",
+  "biome.erdgeschichte.dim.gebirgsrand": "Variscan Mountain Front",
+  "biome.erdgeschichte.dim.eisrand": "Gondwana Ice Margin",
+  "biome.erdgeschichte.dim.trockenland": "Carboniferous Dryland"
 }

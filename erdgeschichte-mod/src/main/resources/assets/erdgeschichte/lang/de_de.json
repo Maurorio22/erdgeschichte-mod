@@ -86,5 +86,21 @@
   "biome.erdgeschichte.karbon_gebirgsrand": "Variszischer Gebirgsrand",
   "biome.erdgeschichte.karbon_eisrand": "Gondwana-Eisrand",
   "block.erdgeschichte.karbon_portal": "Karbon-Portal",
-  "item.erdgeschichte.geologist_hammer": "Geologenhammer"
+  "item.erdgeschichte.geologist_hammer": "Geologenhammer",
+  "block.erdgeschichte.glossopteris_log": "Glossopteris-Stamm",
+  "block.erdgeschichte.glossopteris_leaves": "Glossopteris-Blätter",
+  "block.erdgeschichte.glossopteris_sapling": "Glossopteris-Setzling",
+  "entity.erdgeschichte.trilobite": "Trilobit",
+  "entity.erdgeschichte.orthoceras": "Orthoceras",
+  "item.erdgeschichte.trilobite_bucket": "Eimer mit Trilobit",
+  "item.erdgeschichte.orthoceras_bucket": "Eimer mit Orthoceras",
+  "item.erdgeschichte.trilobite_spawn_egg": "Trilobit-Spawn-Ei",
+  "item.erdgeschichte.orthoceras_spawn_egg": "Orthoceras-Spawn-Ei",
+  "biome.erdgeschichte.karbon_trockenland": "Karbon-Trockenland",
+  "biome.erdgeschichte.dim.steinkohlewald": "Steinkohlewald",
+  "biome.erdgeschichte.dim.flachmeer": "Karbon-Flachmeer",
+  "biome.erdgeschichte.dim.kuestenebene": "Karbon-Küstenebene",
+  "biome.erdgeschichte.dim.gebirgsrand": "Variszischer Gebirgsrand",
+  "biome.erdgeschichte.dim.eisrand": "Gondwana-Eisrand",
+  "biome.erdgeschichte.dim.trockenland": "Karbon-Trockenland"
 }

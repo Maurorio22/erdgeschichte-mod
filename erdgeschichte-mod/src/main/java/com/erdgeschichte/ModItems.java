@@ -11,10 +11,13 @@ import net.minecraft.world.item.BoneMealItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.MobBucketItem;
 import net.minecraft.world.item.PickaxeItem;
 import net.minecraft.world.item.Tiers;
 import net.minecraft.world.item.SpawnEggItem;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.ItemLike;
+import net.minecraft.world.level.material.Fluids;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -40,6 +43,14 @@ public final class ModItems {
             new BoneMealItem(new Item.Properties()));
     public static final Item ARTHROPLEURA_SPAWN_EGG = egg("arthropleura_spawn_egg",
             new SpawnEggItem(ModEntities.ARTHROPLEURA, 0x4A3828, 0xC08A48, new Item.Properties()));
+    public static final Item TRILOBITE_BUCKET = egg("trilobite_bucket",
+            new MobBucketItem(ModEntities.TRILOBITE, Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+    public static final Item ORTHOCERAS_BUCKET = egg("orthoceras_bucket",
+            new MobBucketItem(ModEntities.ORTHOCERAS, Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+    public static final Item TRILOBITE_SPAWN_EGG = egg("trilobite_spawn_egg",
+            new SpawnEggItem(ModEntities.TRILOBITE, 0x5A4C36, 0xB59B6A, new Item.Properties()));
+    public static final Item ORTHOCERAS_SPAWN_EGG = egg("orthoceras_spawn_egg",
+            new SpawnEggItem(ModEntities.ORTHOCERAS, 0xE0D2AE, 0x8A5A3C, new Item.Properties()));
     public static final Item MEGANEURA_SPAWN_EGG = egg("meganeura_spawn_egg",
             new SpawnEggItem(ModEntities.MEGANEURA, 0x2E7A64, 0xC9B26A, new Item.Properties()));
 

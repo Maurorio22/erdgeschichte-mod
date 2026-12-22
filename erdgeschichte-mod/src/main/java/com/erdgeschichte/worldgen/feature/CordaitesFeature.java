@@ -46,6 +46,7 @@ public class CordaitesFeature extends Feature<NoneFeatureConfiguration> {
         }
         TreeUtil.leaf(level, top.above(1), ModBlocks.CORDAITES_LEAVES, o);
         TreeUtil.leaf(level, top.above(2), ModBlocks.CORDAITES_LEAVES, o);
+        TreeUtil.rootSoil(level, o);
         return true;
     }
 }

@@ -48,6 +48,7 @@ public class SigillariaFeature extends Feature<NoneFeatureConfiguration> {
         TreeUtil.leaf(level, cap.south(), ModBlocks.SIGILLARIA_LEAVES, origin);
         TreeUtil.leaf(level, cap.east(), ModBlocks.SIGILLARIA_LEAVES, origin);
         TreeUtil.leaf(level, cap.west(), ModBlocks.SIGILLARIA_LEAVES, origin);
+        TreeUtil.rootSoil(level, origin);
         return true;
     }
 }

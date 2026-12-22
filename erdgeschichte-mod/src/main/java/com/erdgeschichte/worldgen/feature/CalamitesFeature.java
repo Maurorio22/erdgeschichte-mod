@@ -28,6 +28,7 @@ public class CalamitesFeature extends Feature<NoneFeatureConfiguration> {
             if (base == null) continue;
             placed |= stem(level, r, base, origin);
         }
+        if (placed) TreeUtil.rootSoil(level, origin);
         return placed;
     }
 

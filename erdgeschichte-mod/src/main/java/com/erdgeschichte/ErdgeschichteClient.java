@@ -4,6 +4,10 @@ import com.erdgeschichte.client.ArthropleuraModel;
 import com.erdgeschichte.client.ArthropleuraRenderer;
 import com.erdgeschichte.client.MeganeuraModel;
 import com.erdgeschichte.client.MeganeuraRenderer;
+import com.erdgeschichte.client.OrthocerasModel;
+import com.erdgeschichte.client.OrthocerasRenderer;
+import com.erdgeschichte.client.TrilobiteModel;
+import com.erdgeschichte.client.TrilobiteRenderer;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
@@ -26,5 +30,9 @@ public class ErdgeschichteClient implements ClientModInitializer {
         EntityModelLayerRegistry.registerModelLayer(MeganeuraModel.LAYER, MeganeuraModel::createBodyLayer);
         EntityRendererRegistry.register(ModEntities.ARTHROPLEURA, ArthropleuraRenderer::new);
         EntityRendererRegistry.register(ModEntities.MEGANEURA, MeganeuraRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(TrilobiteModel.LAYER, TrilobiteModel::createBodyLayer);
+        EntityModelLayerRegistry.registerModelLayer(OrthocerasModel.LAYER, OrthocerasModel::createBodyLayer);
+        EntityRendererRegistry.register(ModEntities.TRILOBITE, TrilobiteRenderer::new);
+        EntityRendererRegistry.register(ModEntities.ORTHOCERAS, OrthocerasRenderer::new);
     }
 }

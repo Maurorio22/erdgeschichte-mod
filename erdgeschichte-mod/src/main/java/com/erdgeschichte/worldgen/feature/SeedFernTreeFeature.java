@@ -49,6 +49,7 @@ public class SeedFernTreeFeature extends Feature<NoneFeatureConfiguration> {
         // Herz der Krone
         leaf(level, o, top.above(1));
         leaf(level, o, top.above(2));
+        TreeUtil.rootSoil(level, o);
         return true;
     }
 
