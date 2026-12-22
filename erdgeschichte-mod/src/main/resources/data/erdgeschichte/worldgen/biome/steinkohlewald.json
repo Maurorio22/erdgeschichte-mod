@@ -115,6 +115,8 @@
     [
       "erdgeschichte:peat_disk",
       "erdgeschichte:coal_seam",
+      "erdgeschichte:anthracite_ore",
+      "erdgeschichte:fossil_shale",
       "minecraft:ore_dirt",
       "minecraft:ore_gravel",
       "minecraft:ore_granite_upper",
@@ -129,9 +131,7 @@
       "minecraft:ore_diamond",
       "minecraft:ore_lapis",
       "minecraft:ore_copper",
-      "minecraft:ore_clay",
-      "erdgeschichte:anthracite_ore",
-      "erdgeschichte:fossil_shale"
+      "minecraft:ore_clay"
     ],
     [],
     [
