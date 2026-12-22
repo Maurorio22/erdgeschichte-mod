@@ -1,6 +1,10 @@
 {
   "replace": false,
   "values": [
-    "erdgeschichte:steinkohlewald"
+    "erdgeschichte:steinkohlewald",
+    "erdgeschichte:karbon_flachmeer",
+    "erdgeschichte:karbon_kuestenebene",
+    "erdgeschichte:karbon_gebirgsrand",
+    "erdgeschichte:karbon_eisrand"
   ]
 }

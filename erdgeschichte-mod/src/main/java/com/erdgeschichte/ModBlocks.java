@@ -49,16 +49,25 @@ public final class ModBlocks {
     public static final Block SIGILLARIA_LOG = pillar("sigillaria_log");
     public static final Block LEPIDODENDRON_LOG = pillar("lepidodendron_log");
     public static final Block CALAMITES_STEM = pillar("calamites_stem");
+    public static final Block SEED_FERN_LOG = pillar("seed_fern_log");
+    public static final Block PSARONIUS_LOG = pillar("psaronius_log");
+    public static final Block CORDAITES_LOG = pillar("cordaites_log");
 
     // ---- Blätter
     public static final Block SIGILLARIA_LEAVES = leaves("sigillaria_leaves");
     public static final Block LEPIDODENDRON_LEAVES = leaves("lepidodendron_leaves");
     public static final Block CALAMITES_LEAVES = leaves("calamites_leaves");
+    public static final Block SEED_FERN_LEAVES = leaves("seed_fern_leaves");
+    public static final Block PSARONIUS_LEAVES = leaves("psaronius_leaves");
+    public static final Block CORDAITES_LEAVES = leaves("cordaites_leaves");
 
     // ---- Setzlinge
     public static final Block SIGILLARIA_SAPLING = sapling("sigillaria");
     public static final Block LEPIDODENDRON_SAPLING = sapling("lepidodendron");
     public static final Block CALAMITES_SAPLING = sapling("calamites");
+    public static final Block SEED_FERN_SAPLING = sapling("seed_fern");
+    public static final Block PSARONIUS_SAPLING = sapling("psaronius");
+    public static final Block CORDAITES_SAPLING = sapling("cordaites");
 
     // ---- Holzsets (Bretter, Treppen, Stufen, Zäune, Türen ...)
     public static final WoodSet SIGILLARIA = wood("sigillaria", "sigillaria_log", SIGILLARIA_LOG);
@@ -71,6 +80,27 @@ public final class ModBlocks {
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.DIRT).sound(SoundType.MUD)));
     public static final Block HORSETAIL = plant("horsetail");
     public static final Block SEED_FERN = plant("seed_fern");
+    public static final Block ANNULARIA = plant("annularia");
+    public static final Block SPHENOPHYLLUM = plant("sphenophyllum");
+    public static final Block CLUB_MOSS = plant("club_moss");
+
+    // ---- Gesteine der Karbon-Abfolge (Zyklothem)
+    public static final Block SHALE = register("shale",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(1.2f, 3.0f)));
+    public static final Block CARBONIFEROUS_SANDSTONE = register("carboniferous_sandstone",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE)));
+    public static final Block ROOT_SOIL = register("root_soil",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.CLAY)));
+    public static final Block HARD_COAL = register("hard_coal",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COAL_BLOCK)));
+    public static final Block SIDERITE_ORE = register("siderite_ore",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
+    public static final Block PYRITE = register("pyrite",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.RAW_IRON_BLOCK)));
+    public static final Block CARBONIFEROUS_LIMESTONE = register("carboniferous_limestone",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(1.5f, 6.0f)));
+    public static final Block TILLITE = register("tillite",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COBBLESTONE)));
     public static final Block ANTHRACITE_ORE = register("anthracite_ore",
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COAL_ORE)));
     public static final Block FOSSIL_SHALE = register("fossil_shale",
@@ -146,6 +176,10 @@ public final class ModBlocks {
     }
 
     /** Blöcke, die im Client mit "cutout" gerendert werden (Setzlinge, Pflanzen, Türen, Falltüren). */
+    public static List<Block> leavesBlocks() {
+        return ALL_LEAVES;
+    }
+
     public static List<Block> cutoutBlocks() {
         return CUTOUT;
     }
@@ -158,6 +192,7 @@ public final class ModBlocks {
             for (Block b : new Block[]{s.log(), s.strippedLog(), s.wood(), s.strippedWood()}) flam.add(b, 5, 5);
             for (Block b : new Block[]{s.planks(), s.slab(), s.stairs(), s.fence(), s.fenceGate()}) flam.add(b, 5, 20);
         }
+        for (Block b : new Block[]{SEED_FERN_LOG, PSARONIUS_LOG, CORDAITES_LOG}) flam.add(b, 5, 5);
         for (Block b : ALL_LEAVES) {
             flam.add(b, 30, 60);
             CompostingChanceRegistry.INSTANCE.add(b, 0.3f);

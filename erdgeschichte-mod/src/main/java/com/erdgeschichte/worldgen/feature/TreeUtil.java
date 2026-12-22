@@ -63,4 +63,11 @@ final class TreeUtil {
             level.setBlock(pos, block.defaultBlockState().setValue(LeavesBlock.DISTANCE, 1), 2);
         }
     }
+
+    /** Blatt, das nie zerfällt (für weit auskragende Wedel, die zu weit vom Stamm entfernt sind). */
+    static void leafPersistent(LevelAccessor level, BlockPos pos, Block block, BlockPos origin) {
+        if (isLeafFree(level, pos, origin)) {
+            level.setBlock(pos, block.defaultBlockState().setValue(LeavesBlock.PERSISTENT, true), 2);
+        }
+    }
 }

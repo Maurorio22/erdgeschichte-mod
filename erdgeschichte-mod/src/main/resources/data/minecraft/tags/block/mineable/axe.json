@@ -39,6 +39,9 @@
     "erdgeschichte:calamites_door",
     "erdgeschichte:calamites_trapdoor",
     "erdgeschichte:calamites_button",
-    "erdgeschichte:calamites_pressure_plate"
+    "erdgeschichte:calamites_pressure_plate",
+    "erdgeschichte:seed_fern_log",
+    "erdgeschichte:psaronius_log",
+    "erdgeschichte:cordaites_log"
   ]
 }

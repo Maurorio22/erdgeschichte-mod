@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "erdgeschichte:peat"
+    "erdgeschichte:peat",
+    "erdgeschichte:root_soil"
   ]
 }

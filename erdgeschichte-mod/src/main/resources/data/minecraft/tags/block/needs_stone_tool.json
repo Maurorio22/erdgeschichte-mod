@@ -2,6 +2,8 @@
   "replace": false,
   "values": [
     "erdgeschichte:anthracite_ore",
-    "erdgeschichte:fossil_shale"
+    "erdgeschichte:fossil_shale",
+    "erdgeschichte:siderite_ore",
+    "erdgeschichte:pyrite"
   ]
 }

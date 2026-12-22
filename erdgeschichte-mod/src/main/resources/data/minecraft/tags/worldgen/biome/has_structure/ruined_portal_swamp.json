@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "erdgeschichte:steinkohlewald"
+    "erdgeschichte:steinkohlewald",
+    "erdgeschichte:karbon_kuestenebene"
   ]
 }

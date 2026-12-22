@@ -6,7 +6,7 @@
     "targets": [
       {
         "state": {
-          "Name": "minecraft:coal_block"
+          "Name": "erdgeschichte:hard_coal"
         },
         "target": {
           "predicate_type": "minecraft:tag_match",

@@ -6,8 +6,15 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.biome.Biome;
 
 public final class ModBiomes {
-    public static final ResourceKey<Biome> STEINKOHLEWALD =
-            ResourceKey.create(Registries.BIOME, ErdgeschichteMod.id("steinkohlewald"));
+    public static final ResourceKey<Biome> STEINKOHLEWALD = key("steinkohlewald");
+    public static final ResourceKey<Biome> KARBON_FLACHMEER = key("karbon_flachmeer");
+    public static final ResourceKey<Biome> KARBON_KUESTENEBENE = key("karbon_kuestenebene");
+    public static final ResourceKey<Biome> KARBON_GEBIRGSRAND = key("karbon_gebirgsrand");
+    public static final ResourceKey<Biome> KARBON_EISRAND = key("karbon_eisrand");
 
     private ModBiomes() {}
+
+    private static ResourceKey<Biome> key(String name) {
+        return ResourceKey.create(Registries.BIOME, ErdgeschichteMod.id(name));
+    }
 }

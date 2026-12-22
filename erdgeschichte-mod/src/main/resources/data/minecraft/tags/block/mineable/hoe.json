@@ -3,6 +3,9 @@
   "values": [
     "erdgeschichte:sigillaria_leaves",
     "erdgeschichte:lepidodendron_leaves",
-    "erdgeschichte:calamites_leaves"
+    "erdgeschichte:calamites_leaves",
+    "erdgeschichte:seed_fern_leaves",
+    "erdgeschichte:psaronius_leaves",
+    "erdgeschichte:cordaites_leaves"
   ]
 }

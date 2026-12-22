@@ -24,7 +24,13 @@ public class KarbonRegion extends Region {
     @Override
     public void addBiomes(Registry<Biome> registry,
                           Consumer<Pair<Climate.ParameterPoint, ResourceKey<Biome>>> mapper) {
-        this.addModifiedVanillaOverworldBiomes(mapper, builder ->
-                builder.replaceBiome(Biomes.SWAMP, ModBiomes.STEINKOHLEWALD));
+        this.addModifiedVanillaOverworldBiomes(mapper, builder -> {
+            builder.replaceBiome(Biomes.SWAMP, ModBiomes.STEINKOHLEWALD);
+            builder.replaceBiome(Biomes.MANGROVE_SWAMP, ModBiomes.KARBON_KUESTENEBENE);
+            builder.replaceBiome(Biomes.WARM_OCEAN, ModBiomes.KARBON_FLACHMEER);
+            builder.replaceBiome(Biomes.LUKEWARM_OCEAN, ModBiomes.KARBON_FLACHMEER);
+            builder.replaceBiome(Biomes.WINDSWEPT_HILLS, ModBiomes.KARBON_GEBIRGSRAND);
+            builder.replaceBiome(Biomes.SNOWY_PLAINS, ModBiomes.KARBON_EISRAND);
+        });
     }
 }

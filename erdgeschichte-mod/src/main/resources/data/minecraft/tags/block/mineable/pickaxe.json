@@ -2,6 +2,13 @@
   "replace": false,
   "values": [
     "erdgeschichte:anthracite_ore",
-    "erdgeschichte:fossil_shale"
+    "erdgeschichte:fossil_shale",
+    "erdgeschichte:shale",
+    "erdgeschichte:carboniferous_sandstone",
+    "erdgeschichte:hard_coal",
+    "erdgeschichte:siderite_ore",
+    "erdgeschichte:pyrite",
+    "erdgeschichte:carboniferous_limestone",
+    "erdgeschichte:tillite"
   ]
 }
