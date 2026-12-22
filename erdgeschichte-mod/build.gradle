@@ -11,6 +11,10 @@ repositories {
     maven { url = 'https://maven.minecraftforge.net/' }   // TerraBlender
 }
 
+loom {
+    accessWidenerPath = file("src/main/resources/erdgeschichte.accesswidener")
+}
+
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     mappings loom.officialMojangMappings()

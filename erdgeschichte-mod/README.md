@@ -9,7 +9,7 @@ To download it: open the repository's **Actions** tab, select the successful **B
 
 The artifact is a ZIP containing the built JAR(s). Extract it and place the mod JAR in the Minecraft `mods` folder alongside Fabric API and the compatible Fabric version of TerraBlender.
 
-## Inhalt (Version 0.4.0)
+## Inhalt (Version 0.5.0)
 
 **Steinkohlewald (Karbon)** – ersetzt einen Teil der Vanilla-Sümpfe (TerraBlender).
 
@@ -42,6 +42,14 @@ The artifact is a ZIP containing the built JAR(s). Extract it and place the mod 
   - `karbon_kuestenebene` (ersetzt Mangrovensumpf; Delta mit Sand/Ton, Psaronius, Calamites)
   - `karbon_gebirgsrand` (ersetzt Windgepeitschte Hügel; Basalt, Tuff, Magma, Lavaseen, Aschepartikel)
   - `karbon_eisrand` (ersetzt Verschneite Ebenen; Tillit, kalte Cordaites-Bestände)
+
+## Neu in 0.5.0
+- **Geologenhammer:** Werte wie eine Eisenspitzhacke. Liegt mit 30 % in Schmied-Truhen und 20 % in Steinmetz-Truhen von Dörfern.
+- **Geologenhaus:** neues Dorfhaus (alle fünf Dorftypen, Gewicht 3). Die Truhe enthält garantiert einen Geologenhammer sowie Uhr, Kohle, Pyrit, Fossilien u. a.
+  Die Datei liegt unter `data/erdgeschichte/structure/village/geologist_house.nbt` und wird beim Serverstart per Access Widener in die Pools eingefügt (`world/VillageGeologistHouse.java`).
+- **Karbon-Dimension** (`erdgeschichte:karbon`): vanilla-Terrain mit den fünf Karbon-Biomen (Flachmeer, Küstenebene, Gebirgsrand, Eisrand, Steinkohlewald), keine Dörfer.
+- **Portal:** Rahmen aus Kohleblöcken (auch Steinkohle), innen 2x3 bis 21x21 wie beim Netherportal, Rechtsklick mit einer Uhr entzündet es.
+  Gegenportal wird automatisch gesucht oder gebaut (Kohleblock-Rahmen auf Sandsteinplattform).
 
 ## Hinweise
 - Türen/Tore/Knöpfe nutzen die Vanilla-Eiche als BlockSetType/WoodType (Sounds wie Eiche).

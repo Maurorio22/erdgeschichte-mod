@@ -84,5 +84,7 @@
   "biome.erdgeschichte.karbon_flachmeer": "Carboniferous Shallow Sea",
   "biome.erdgeschichte.karbon_kuestenebene": "Carboniferous Coastal Plain",
   "biome.erdgeschichte.karbon_gebirgsrand": "Variscan Mountain Front",
-  "biome.erdgeschichte.karbon_eisrand": "Gondwana Ice Margin"
+  "biome.erdgeschichte.karbon_eisrand": "Gondwana Ice Margin",
+  "block.erdgeschichte.karbon_portal": "Carboniferous Portal",
+  "item.erdgeschichte.geologist_hammer": "Geologist's Hammer"
 }

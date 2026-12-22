@@ -84,5 +84,7 @@
   "biome.erdgeschichte.karbon_flachmeer": "Karbon-Flachmeer",
   "biome.erdgeschichte.karbon_kuestenebene": "Karbon-Küstenebene",
   "biome.erdgeschichte.karbon_gebirgsrand": "Variszischer Gebirgsrand",
-  "biome.erdgeschichte.karbon_eisrand": "Gondwana-Eisrand"
+  "biome.erdgeschichte.karbon_eisrand": "Gondwana-Eisrand",
+  "block.erdgeschichte.karbon_portal": "Karbon-Portal",
+  "item.erdgeschichte.geologist_hammer": "Geologenhammer"
 }

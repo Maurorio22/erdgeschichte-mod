@@ -16,5 +16,8 @@ public class ErdgeschichteMod implements ModInitializer {
         ModEntities.register();
         ModItems.register();
         ModFeatures.register();
+        com.erdgeschichte.world.ModLoot.register();
+        com.erdgeschichte.world.VillageGeologistHouse.register();
+        com.erdgeschichte.portal.KarbonPortals.register();
     }
 }

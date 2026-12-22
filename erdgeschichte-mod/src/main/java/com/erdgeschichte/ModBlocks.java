@@ -1,6 +1,7 @@
 package com.erdgeschichte;
 
 import com.erdgeschichte.block.PlantBlock;
+import com.erdgeschichte.portal.KarbonPortalBlock;
 import net.fabricmc.fabric.api.registry.CompostingChanceRegistry;
 import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.fabricmc.fabric.api.registry.StrippableBlockRegistry;
@@ -31,6 +32,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
+import net.minecraft.world.level.material.PushReaction;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -105,6 +107,11 @@ public final class ModBlocks {
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COAL_ORE)));
     public static final Block FOSSIL_SHALE = register("fossil_shale",
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(1.5f, 6.0f)));
+
+    /** Portal in die Karbon-Dimension; hat bewusst kein Item. */
+    public static final Block KARBON_PORTAL = Registry.register(BuiltInRegistries.BLOCK, ErdgeschichteMod.id("karbon_portal"),
+            new KarbonPortalBlock(BlockBehaviour.Properties.of().noCollission().strength(-1.0f).sound(SoundType.GLASS)
+                    .lightLevel(state -> 11).pushReaction(PushReaction.BLOCK).noLootTable()));
 
     private ModBlocks() {}
 

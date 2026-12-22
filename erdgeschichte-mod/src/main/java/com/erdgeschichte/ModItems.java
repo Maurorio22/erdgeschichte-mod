@@ -11,6 +11,8 @@ import net.minecraft.world.item.BoneMealItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.PickaxeItem;
+import net.minecraft.world.item.Tiers;
 import net.minecraft.world.item.SpawnEggItem;
 import net.minecraft.world.level.ItemLike;
 
@@ -28,6 +30,9 @@ public final class ModItems {
     public static final Item PLANT_FOSSIL = item("plant_fossil");
     /** Chitin: Panzerreste der Riesengliederfüßer (Dünger). */
     public static final Item CHITIN = item("chitin");
+    /** Geologenhammer: gleiche Werte wie eine Eisenspitzhacke. */
+    public static final Item GEOLOGIST_HAMMER = Registry.register(BuiltInRegistries.ITEM, ErdgeschichteMod.id("geologist_hammer"),
+            new PickaxeItem(Tiers.IRON, new Item.Properties().attributes(PickaxeItem.createAttributes(Tiers.IRON, 1.0f, -2.8f))));
     /** Lepidostrobus: Zapfen der Schuppenbäume; enthält Sporen. */
     public static final Item LEPIDOSTROBUS = item("lepidostrobus");
     /** Sporen wirken wie Knochenmehl. */
@@ -61,6 +66,7 @@ public final class ModItems {
         FuelRegistry.INSTANCE.add(ANTHRACITE, 2400);
         FuelRegistry.INSTANCE.add(ModBlocks.HARD_COAL, 16000);
         EXTRA.add(SPORES);
+        EXTRA.add(GEOLOGIST_HAMMER);
 
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, TAB, FabricItemGroup.builder()
                 .title(Component.translatable("itemGroup.erdgeschichte"))
