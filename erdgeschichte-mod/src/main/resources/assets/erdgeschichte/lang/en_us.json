@@ -96,11 +96,5 @@
   "item.erdgeschichte.orthoceras_bucket": "Bucket of Orthoceras",
   "item.erdgeschichte.trilobite_spawn_egg": "Trilobite Spawn Egg",
   "item.erdgeschichte.orthoceras_spawn_egg": "Orthoceras Spawn Egg",
-  "biome.erdgeschichte.karbon_trockenland": "Carboniferous Dryland",
-  "biome.erdgeschichte.dim.steinkohlewald": "Coal Forest",
-  "biome.erdgeschichte.dim.flachmeer": "Carboniferous Shallow Sea",
-  "biome.erdgeschichte.dim.kuestenebene": "Carboniferous Coastal Plain",
-  "biome.erdgeschichte.dim.gebirgsrand": "Variscan Mountain Front",
-  "biome.erdgeschichte.dim.eisrand": "Gondwana Ice Margin",
-  "biome.erdgeschichte.dim.trockenland": "Carboniferous Dryland"
+  "biome.erdgeschichte.karbon_trockenland": "Carboniferous Dryland"
 }

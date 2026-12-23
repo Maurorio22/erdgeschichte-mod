@@ -3,7 +3,7 @@
   "id": "erdgeschichte",
   "version": "${version}",
   "name": "Erdgeschichte",
-  "description": "Bringt die Erdgeschichte nach Minecraft. Version 0.1: Steinkohlewald (Karbon) mit Sigillaria, Lepidodendron, Calamites und Sümpfen.",
+  "description": "Bringt die Erdgeschichte nach Minecraft: Karbon-Dimension mit eigenen Biomen, Bäumen, Mobs und Gesteinen.",
   "authors": [
     "du"
   ],
@@ -15,17 +15,13 @@
     ],
     "client": [
       "com.erdgeschichte.ErdgeschichteClient"
-    ],
-    "terrablender": [
-      "com.erdgeschichte.worldgen.ErdgeschichteTerraBlender"
     ]
   },
   "depends": {
     "fabricloader": ">=0.16.0",
     "minecraft": "~1.21.1",
     "java": ">=21",
-    "fabric-api": "*",
-    "terrablender": "*"
+    "fabric-api": "*"
   },
   "accessWidener": "erdgeschichte.accesswidener"
 }

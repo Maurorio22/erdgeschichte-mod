@@ -8,7 +8,6 @@ group = project.maven_group
 base { archivesName = project.archives_base_name }
 
 repositories {
-    maven { url = 'https://maven.minecraftforge.net/' }   // TerraBlender
 }
 
 loom {
@@ -20,7 +19,6 @@ dependencies {
     mappings loom.officialMojangMappings()
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
     modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
-    modImplementation "com.github.glitchfiend:TerraBlender-fabric:${project.terrablender_version}"
 }
 
 processResources {

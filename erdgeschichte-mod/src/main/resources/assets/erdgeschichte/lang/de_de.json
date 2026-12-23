@@ -96,11 +96,5 @@
   "item.erdgeschichte.orthoceras_bucket": "Eimer mit Orthoceras",
   "item.erdgeschichte.trilobite_spawn_egg": "Trilobit-Spawn-Ei",
   "item.erdgeschichte.orthoceras_spawn_egg": "Orthoceras-Spawn-Ei",
-  "biome.erdgeschichte.karbon_trockenland": "Karbon-Trockenland",
-  "biome.erdgeschichte.dim.steinkohlewald": "Steinkohlewald",
-  "biome.erdgeschichte.dim.flachmeer": "Karbon-Flachmeer",
-  "biome.erdgeschichte.dim.kuestenebene": "Karbon-Küstenebene",
-  "biome.erdgeschichte.dim.gebirgsrand": "Variszischer Gebirgsrand",
-  "biome.erdgeschichte.dim.eisrand": "Gondwana-Eisrand",
-  "biome.erdgeschichte.dim.trockenland": "Karbon-Trockenland"
+  "biome.erdgeschichte.karbon_trockenland": "Karbon-Trockenland"
 }

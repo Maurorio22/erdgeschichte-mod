@@ -7,11 +7,11 @@ After uploading the project to a GitHub repository, the workflow builds it with 
 
 To download it: open the repository's **Actions** tab, select the successful **Build Erdgeschichte Mod** run, and download the `erdgeschichte-mod` artifact.
 
-The artifact is a ZIP containing the built JAR(s). Extract it and place the mod JAR in the Minecraft `mods` folder alongside Fabric API and the compatible Fabric version of TerraBlender.
+The artifact is a ZIP containing the built JAR(s). Extract it and place the mod JAR in the Minecraft `mods` folder alongside Fabric API (TerraBlender is no longer required).
 
 ## Inhalt (Version 0.6.0)
 
-**Steinkohlewald (Karbon)** – ersetzt einen Teil der Vanilla-Sümpfe (TerraBlender).
+**Karbon-Dimension** – alle Biome der Mod gibt es nur dort (Portal: Kohleblock-Rahmen + Uhr).
 
 - Bäume: Sigillaria, Lepidodendron, Calamites und **Samenfarn (Medullosa)** (eigene Feature-Klassen in `worldgen/feature/`)
 - **Setzlinge** für alle drei Bäume (Drop aus Blättern, wachsen mit Knochenmehl/Zeit; stehen auf Erde, Gras, Torf)
@@ -37,7 +37,7 @@ The artifact is a ZIP containing the built JAR(s). Extract it and place the mod 
 - Neue Blöcke: Schieferton, Karbon-Sandstein, Wurzelboden, Steinkohle (droppt 2-4 Kohle), Toneisenstein (Roheisen), Pyrit (+ Feuerstein = Feuerzeug), Kohlenkalk, Tillit
 - Neue Bäume: **Psaronius** (Baumfarn, Schirmkrone), **Cordaites** (Vorläufer der Nadelbäume); je Stamm, Blätter, Setzling
 - Neue Pflanzen: Annularia, Sphenophyllum, Bärlapp; Items: Lepidostrobus-Zapfen (aus Lepidodendron-Blättern), Sporen (wirken wie Knochenmehl)
-- Neue Biome (TerraBlender, ersetzen Vanilla-Biome in der Mod-Region): 
+- Neue Biome (nur in der Karbon-Dimension):
   - `karbon_flachmeer` (ersetzt warme/lauwarme Ozeane; Kohlenkalk-Meeresboden, Korallen, Seegurken)
   - `karbon_kuestenebene` (ersetzt Mangrovensumpf; Delta mit Sand/Ton, Psaronius, Calamites)
   - `karbon_gebirgsrand` (ersetzt Windgepeitschte Hügel; Basalt, Tuff, Magma, Lavaseen, Aschepartikel)
@@ -50,6 +50,14 @@ The artifact is a ZIP containing the built JAR(s). Extract it and place the mod 
 - **Karbon-Dimension** (`erdgeschichte:karbon`): vanilla-Terrain mit den fünf Karbon-Biomen (Flachmeer, Küstenebene, Gebirgsrand, Eisrand, Steinkohlewald), keine Dörfer.
 - **Portal:** Rahmen aus Kohleblöcken (auch Steinkohle), innen 2x3 bis 21x21 wie beim Netherportal, Rechtsklick mit einer Uhr entzündet es.
   Gegenportal wird automatisch gesucht oder gebaut (Kohleblock-Rahmen auf Sandsteinplattform).
+
+## Neu in 0.7.0
+- **Keine Mod-Biome mehr in der Overworld.** TerraBlender ist entfernt (nicht mehr nötig); in `mods` reicht Fabric API.
+- Die Dimension nutzt direkt die normalen Biome (`erdgeschichte:steinkohlewald`, `erdgeschichte:karbon_*`); die Kopien unter `biome/dim/` und alle Struktur-Tags entfallen.
+  Weil die Biome in keinem Tag stehen, entstehen dort keine Vanilla-Strukturen.
+- In der **Overworld** bleiben nur die Gesteine: Schieferton, Karbon-Sandstein, Kohlenkalk, Tillit, Steinkohle, Toneisenstein, Pyrit, Anthrazit-Erz und Fossilschiefer
+  entstehen als Adern im Untergrund (`world/OverworldRocks.java`, Features `ow_*`). Die Werte stehen in `placed_feature/ow_*.json`.
+- Bereits erkundete Chunks behalten ihre alten Karbon-Biome; neue Chunks bekommen sie nicht mehr.
 
 ## Neu in 0.6.0
 - **Dimension ohne Vanilla-Strukturen:** Die Dimension nutzt eigene Biom-Kopien (`worldgen/biome/dim/*.json`), die in keinem Struktur-Tag stehen.
