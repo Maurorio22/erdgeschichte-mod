@@ -15,17 +15,13 @@
     ],
     "client": [
       "com.erdgeschichte.ErdgeschichteClient"
-    ],
-    "terrablender": [
-      "com.erdgeschichte.worldgen.ErdgeschichteTerraBlender"
     ]
   },
   "depends": {
     "fabricloader": ">=0.16.0",
     "minecraft": "~1.21.1",
     "java": ">=21",
-    "fabric-api": "*",
-    "terrablender": "*"
+    "fabric-api": "*"
   },
   "accessWidener": "erdgeschichte.accesswidener"
 }
