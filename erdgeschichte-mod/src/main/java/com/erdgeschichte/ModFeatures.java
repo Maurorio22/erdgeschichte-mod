@@ -20,8 +20,9 @@ public final class ModFeatures {
     public static final Feature<?> PSARONIUS = register("psaronius", new PsaroniusFeature());
     public static final Feature<?> CORDAITES = register("cordaites", new CordaitesFeature());
     public static final Feature<?> GLOSSOPTERIS = register("glossopteris", new GlossopterisFeature());
-    public static final Feature<?> CYCLOTHEM = register("cyclothem", new CyclothemFeature(false));
-    public static final Feature<?> MARINE_CYCLOTHEM = register("marine_cyclothem", new CyclothemFeature(true));
+    public static final Feature<?> CYCLOTHEM = register("cyclothem", new CyclothemFeature(0));
+    public static final Feature<?> EVAPORITES = register("evaporites", new CyclothemFeature(2));
+    public static final Feature<?> MARINE_CYCLOTHEM = register("marine_cyclothem", new CyclothemFeature(1));
 
     private ModFeatures() {}
 

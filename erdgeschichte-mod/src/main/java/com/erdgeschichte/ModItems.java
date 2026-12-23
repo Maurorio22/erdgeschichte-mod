@@ -33,6 +33,10 @@ public final class ModItems {
     public static final Item PLANT_FOSSIL = item("plant_fossil");
     /** Chitin: Panzerreste der Riesengliederfüßer (Dünger). */
     public static final Item CHITIN = item("chitin");
+    public static final Item SALT = item("salt");
+    /** Kalidünger: wirkt wie Knochenmehl. */
+    public static final Item POTASH = Registry.register(BuiltInRegistries.ITEM, ErdgeschichteMod.id("potash"),
+            new BoneMealItem(new Item.Properties()));
     /** Geologenhammer: gleiche Werte wie eine Eisenspitzhacke. */
     public static final Item GEOLOGIST_HAMMER = Registry.register(BuiltInRegistries.ITEM, ErdgeschichteMod.id("geologist_hammer"),
             new PickaxeItem(Tiers.IRON, new Item.Properties().attributes(PickaxeItem.createAttributes(Tiers.IRON, 1.0f, -2.8f))));
@@ -47,6 +51,12 @@ public final class ModItems {
             new MobBucketItem(ModEntities.TRILOBITE, Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
     public static final Item ORTHOCERAS_BUCKET = egg("orthoceras_bucket",
             new MobBucketItem(ModEntities.ORTHOCERAS, Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+    public static final Item EURYPTERID_BUCKET = egg("eurypterid_bucket",
+            new MobBucketItem(ModEntities.EURYPTERID, Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+    public static final Item EURYPTERID_SPAWN_EGG = egg("eurypterid_spawn_egg",
+            new SpawnEggItem(ModEntities.EURYPTERID, 0x7A5C34, 0xC9A45E, new Item.Properties()));
+    public static final Item ICHTHYOSTEGA_SPAWN_EGG = egg("ichthyostega_spawn_egg",
+            new SpawnEggItem(ModEntities.ICHTHYOSTEGA, 0x5C6B3A, 0xB5A060, new Item.Properties()));
     public static final Item TRILOBITE_SPAWN_EGG = egg("trilobite_spawn_egg",
             new SpawnEggItem(ModEntities.TRILOBITE, 0x5A4C36, 0xB59B6A, new Item.Properties()));
     public static final Item ORTHOCERAS_SPAWN_EGG = egg("orthoceras_spawn_egg",
@@ -77,6 +87,7 @@ public final class ModItems {
         FuelRegistry.INSTANCE.add(ANTHRACITE, 2400);
         FuelRegistry.INSTANCE.add(ModBlocks.HARD_COAL, 16000);
         EXTRA.add(SPORES);
+        EXTRA.add(POTASH);
         EXTRA.add(GEOLOGIST_HAMMER);
 
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, TAB, FabricItemGroup.builder()

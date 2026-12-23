@@ -51,6 +51,14 @@ The artifact is a ZIP containing the built JAR(s). Extract it and place the mod 
 - **Portal:** Rahmen aus Kohleblöcken (auch Steinkohle), innen 2x3 bis 21x21 wie beim Netherportal, Rechtsklick mit einer Uhr entzündet es.
   Gegenportal wird automatisch gesucht oder gebaut (Kohleblock-Rahmen auf Sandsteinplattform).
 
+## Neu in 0.8.0
+- **Perm-Dimension** (`erdgeschichte:perm`): Portal aus Steinsalz-Blöcken (Rahmen wie Netherportal, innen 2x3 bis 21x21), entzündet mit einer Uhr.
+  Die Portal-Logik ist jetzt allgemein (`portal/EraPortals.java`), weitere Zeitalter brauchen nur einen neuen Eintrag.
+- **Perm-Biome:** Perm-Wüste (Rotliegend, Rotsand/Rotsandstein), Perm-Trockenwald (Glossopteris, Cordaites), Perm-Salzpfanne (Salzkruste), Zechsteinmeer (Salzboden, Seelilien).
+- **Salzgesteine:** Steinsalz (droppt Salz) und Kalisalz (droppt Kalidünger, wirkt wie Knochenmehl). Unter den Perm-Biomen liegt eine Zechstein-Abfolge
+  (Kupferschiefer, Zechsteinkalk, Älteres Steinsalz, Kalilager, Jüngeres Steinsalz). In der Overworld gibt es beide Salze als Adern (`ow_rock_salt`, `ow_potash`).
+- **Ichthyostega** in der Karbon-Küstenebene, **Eurypteriden** (Seeskorpione, mit Eimer) und **Seelilien** im Karbon-Flachmeer und im Zechsteinmeer.
+
 ## Neu in 0.7.0
 - **Keine Mod-Biome mehr in der Overworld.** TerraBlender ist entfernt (nicht mehr nötig); in `mods` reicht Fabric API.
 - Die Dimension nutzt direkt die normalen Biome (`erdgeschichte:steinkohlewald`, `erdgeschichte:karbon_*`); die Kopien unter `biome/dim/` und alle Struktur-Tags entfallen.

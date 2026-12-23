@@ -53,6 +53,12 @@
         "weight": 14,
         "minCount": 1,
         "maxCount": 3
+      },
+      {
+        "type": "erdgeschichte:eurypterid",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 2
       }
     ],
     "misc": [],
@@ -106,7 +112,8 @@
     [
       "minecraft:warm_ocean_vegetation",
       "minecraft:seagrass_warm",
-      "minecraft:sea_pickle"
+      "minecraft:sea_pickle",
+      "erdgeschichte:crinoid_patch"
     ],
     []
   ]

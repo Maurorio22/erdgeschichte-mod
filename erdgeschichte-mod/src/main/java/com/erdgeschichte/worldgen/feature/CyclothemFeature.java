@@ -16,11 +16,12 @@ import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConf
  * Die marine Variante erzeugt Kohlenkalk-Folgen (Kalkstein/Schieferton).
  */
 public class CyclothemFeature extends Feature<NoneFeatureConfiguration> {
-    private final boolean marine;
+    /** 0 = Kohle-Zyklothem, 1 = marine Kalk-Folge, 2 = Evaporite (Zechstein: Steinsalz und Kalisalz). */
+    private final int mode;
 
-    public CyclothemFeature(boolean marine) {
+    public CyclothemFeature(int mode) {
         super(NoneFeatureConfiguration.CODEC);
-        this.marine = marine;
+        this.mode = mode;
     }
 
     @Override
@@ -37,7 +38,9 @@ public class CyclothemFeature extends Feature<NoneFeatureConfiguration> {
         for (int dx = 0; dx < 16; dx++) {
             for (int dz = 0; dz < 16; dz++) {
                 int x = x0 + dx, z = z0 + dz;
-                int n = marine ? marineLayers(seed, x, z, blocks, thick) : coalLayers(seed, x, z, blocks, thick);
+                int n = mode == 1 ? marineLayers(seed, x, z, blocks, thick)
+                        : mode == 2 ? evaporiteLayers(seed, x, z, blocks, thick)
+                        : coalLayers(seed, x, z, blocks, thick);
                 int y = 6 + (int) (Noise2D.value(seed, 1, x, z, 96) * 20.0);
                 for (int i = 0; i < n; i++) {
                     for (int t = 0; t < thick[i]; t++, y++) {
@@ -79,6 +82,18 @@ public class CyclothemFeature extends Feature<NoneFeatureConfiguration> {
         b[n] = ModBlocks.CARBONIFEROUS_LIMESTONE;  t[n++] = 3 + (int) (v(seed, 13, x, z, 64) * 3);
         b[n] = ModBlocks.SHALE;                    t[n++] = 1 + (int) (v(seed, 14, x, z, 40) * 2);
         b[n] = ModBlocks.CARBONIFEROUS_LIMESTONE;  t[n++] = 2 + (int) (v(seed, 15, x, z, 64) * 3);
+        b[n] = ModBlocks.SHALE;                    t[n++] = 1;
+        return n;
+    }
+
+    private static int evaporiteLayers(long seed, int x, int z, Block[] b, int[] t) {
+        int n = 0;
+        b[n] = ModBlocks.SHALE;                    t[n++] = 1 + (int) (v(seed, 22, x, z, 48) * 2);   // Kupferschiefer
+        b[n] = ModBlocks.CARBONIFEROUS_LIMESTONE;  t[n++] = 2 + (int) (v(seed, 23, x, z, 64) * 2);   // Zechsteinkalk
+        b[n] = ModBlocks.ROCK_SALT;                t[n++] = 3 + (int) (v(seed, 24, x, z, 80) * 4);   // Älteres Steinsalz
+        int potash = (int) (v(seed, 25, x, z, 56) * 3.0);                                            // Kalilager, nur stellenweise
+        if (potash > 0) { b[n] = ModBlocks.POTASH_SALT; t[n++] = potash; }
+        b[n] = ModBlocks.ROCK_SALT;                t[n++] = 2 + (int) (v(seed, 26, x, z, 80) * 4);   // Jüngeres Steinsalz
         b[n] = ModBlocks.SHALE;                    t[n++] = 1;
         return n;
     }

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "erdgeschichte:block/perm_portal_x"
+    },
+    "axis=z": {
+      "model": "erdgeschichte:block/perm_portal_z"
+    }
+  }
+}

@@ -19,6 +19,6 @@ public class ErdgeschichteMod implements ModInitializer {
         com.erdgeschichte.world.ModLoot.register();
         com.erdgeschichte.world.VillageGeologistHouse.register();
         com.erdgeschichte.world.OverworldRocks.register();
-        com.erdgeschichte.portal.KarbonPortals.register();
+        com.erdgeschichte.portal.EraPortals.register();
     }
 }

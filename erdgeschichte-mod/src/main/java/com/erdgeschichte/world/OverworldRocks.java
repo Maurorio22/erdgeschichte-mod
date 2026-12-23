@@ -16,7 +16,7 @@ import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 public final class OverworldRocks {
     private static final String[] FEATURES = {
             "ow_shale", "ow_sandstone", "ow_limestone", "ow_tillite", "ow_hard_coal",
-            "ow_siderite", "ow_pyrite", "ow_anthracite", "ow_fossil_shale"
+            "ow_siderite", "ow_pyrite", "ow_anthracite", "ow_fossil_shale", "ow_rock_salt", "ow_potash"
     };
 
     private OverworldRocks() {}

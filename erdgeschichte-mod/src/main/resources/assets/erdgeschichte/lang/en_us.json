@@ -96,5 +96,20 @@
   "item.erdgeschichte.orthoceras_bucket": "Bucket of Orthoceras",
   "item.erdgeschichte.trilobite_spawn_egg": "Trilobite Spawn Egg",
   "item.erdgeschichte.orthoceras_spawn_egg": "Orthoceras Spawn Egg",
-  "biome.erdgeschichte.karbon_trockenland": "Carboniferous Dryland"
+  "biome.erdgeschichte.karbon_trockenland": "Carboniferous Dryland",
+  "block.erdgeschichte.rock_salt": "Rock Salt",
+  "block.erdgeschichte.potash_salt": "Potash Salt",
+  "block.erdgeschichte.crinoid": "Sea Lily",
+  "block.erdgeschichte.perm_portal": "Permian Portal",
+  "item.erdgeschichte.salt": "Salt",
+  "item.erdgeschichte.potash": "Potash",
+  "entity.erdgeschichte.ichthyostega": "Ichthyostega",
+  "entity.erdgeschichte.eurypterid": "Eurypterid (Sea Scorpion)",
+  "item.erdgeschichte.eurypterid_bucket": "Bucket of Eurypterid",
+  "item.erdgeschichte.ichthyostega_spawn_egg": "Ichthyostega Spawn Egg",
+  "item.erdgeschichte.eurypterid_spawn_egg": "Eurypterid Spawn Egg",
+  "biome.erdgeschichte.perm_wueste": "Permian Desert (Rotliegend)",
+  "biome.erdgeschichte.perm_trockenwald": "Permian Dry Woodland",
+  "biome.erdgeschichte.perm_salzpfanne": "Permian Salt Pan",
+  "biome.erdgeschichte.perm_zechsteinmeer": "Zechstein Sea"
 }

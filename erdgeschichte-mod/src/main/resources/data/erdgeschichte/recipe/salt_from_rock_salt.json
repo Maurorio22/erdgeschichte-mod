@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "erdgeschichte:rock_salt"
+    }
+  ],
+  "result": {
+    "id": "erdgeschichte:salt",
+    "count": 4
+  }
+}

@@ -96,5 +96,20 @@
   "item.erdgeschichte.orthoceras_bucket": "Eimer mit Orthoceras",
   "item.erdgeschichte.trilobite_spawn_egg": "Trilobit-Spawn-Ei",
   "item.erdgeschichte.orthoceras_spawn_egg": "Orthoceras-Spawn-Ei",
-  "biome.erdgeschichte.karbon_trockenland": "Karbon-Trockenland"
+  "biome.erdgeschichte.karbon_trockenland": "Karbon-Trockenland",
+  "block.erdgeschichte.rock_salt": "Steinsalz",
+  "block.erdgeschichte.potash_salt": "Kalisalz",
+  "block.erdgeschichte.crinoid": "Seelilie",
+  "block.erdgeschichte.perm_portal": "Perm-Portal",
+  "item.erdgeschichte.salt": "Salz",
+  "item.erdgeschichte.potash": "Kalidünger",
+  "entity.erdgeschichte.ichthyostega": "Ichthyostega",
+  "entity.erdgeschichte.eurypterid": "Eurypteride (Seeskorpion)",
+  "item.erdgeschichte.eurypterid_bucket": "Eimer mit Eurypteride",
+  "item.erdgeschichte.ichthyostega_spawn_egg": "Ichthyostega-Spawn-Ei",
+  "item.erdgeschichte.eurypterid_spawn_egg": "Eurypteriden-Spawn-Ei",
+  "biome.erdgeschichte.perm_wueste": "Perm-Wüste (Rotliegend)",
+  "biome.erdgeschichte.perm_trockenwald": "Perm-Trockenwald",
+  "biome.erdgeschichte.perm_salzpfanne": "Perm-Salzpfanne",
+  "biome.erdgeschichte.perm_zechsteinmeer": "Zechsteinmeer"
 }

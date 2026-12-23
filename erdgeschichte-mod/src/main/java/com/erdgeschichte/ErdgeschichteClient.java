@@ -2,6 +2,10 @@ package com.erdgeschichte;
 
 import com.erdgeschichte.client.ArthropleuraModel;
 import com.erdgeschichte.client.ArthropleuraRenderer;
+import com.erdgeschichte.client.EurypteridModel;
+import com.erdgeschichte.client.EurypteridRenderer;
+import com.erdgeschichte.client.IchthyostegaModel;
+import com.erdgeschichte.client.IchthyostegaRenderer;
 import com.erdgeschichte.client.MeganeuraModel;
 import com.erdgeschichte.client.MeganeuraRenderer;
 import com.erdgeschichte.client.OrthocerasModel;
@@ -34,5 +38,9 @@ public class ErdgeschichteClient implements ClientModInitializer {
         EntityModelLayerRegistry.registerModelLayer(OrthocerasModel.LAYER, OrthocerasModel::createBodyLayer);
         EntityRendererRegistry.register(ModEntities.TRILOBITE, TrilobiteRenderer::new);
         EntityRendererRegistry.register(ModEntities.ORTHOCERAS, OrthocerasRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(IchthyostegaModel.LAYER, IchthyostegaModel::createBodyLayer);
+        EntityModelLayerRegistry.registerModelLayer(EurypteridModel.LAYER, EurypteridModel::createBodyLayer);
+        EntityRendererRegistry.register(ModEntities.ICHTHYOSTEGA, IchthyostegaRenderer::new);
+        EntityRendererRegistry.register(ModEntities.EURYPTERID, EurypteridRenderer::new);
     }
 }

@@ -9,6 +9,8 @@
     "erdgeschichte:siderite_ore",
     "erdgeschichte:pyrite",
     "erdgeschichte:carboniferous_limestone",
-    "erdgeschichte:tillite"
+    "erdgeschichte:tillite",
+    "erdgeschichte:rock_salt",
+    "erdgeschichte:potash_salt"
   ]
 }

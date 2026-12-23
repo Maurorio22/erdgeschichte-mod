@@ -2,6 +2,7 @@ package com.erdgeschichte;
 
 import com.erdgeschichte.block.PlantBlock;
 import com.erdgeschichte.portal.KarbonPortalBlock;
+import com.erdgeschichte.portal.PermPortalBlock;
 import net.fabricmc.fabric.api.registry.CompostingChanceRegistry;
 import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.fabricmc.fabric.api.registry.StrippableBlockRegistry;
@@ -23,6 +24,7 @@ import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.PressurePlateBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SaplingBlock;
+import net.minecraft.world.level.block.SeagrassBlock;
 import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.StairBlock;
@@ -104,6 +106,12 @@ public final class ModBlocks {
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.RAW_IRON_BLOCK)));
     public static final Block CARBONIFEROUS_LIMESTONE = register("carboniferous_limestone",
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(1.5f, 6.0f)));
+    public static final Block ROCK_SALT = register("rock_salt",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.CALCITE)));
+    public static final Block POTASH_SALT = register("potash_salt",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.CALCITE)));
+    /** Seelilie (Crinoide): Unterwasserpflanze, verhält sich wie Seegras. */
+    public static final Block CRINOID = crinoid();
     public static final Block TILLITE = register("tillite",
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COBBLESTONE)));
     public static final Block ANTHRACITE_ORE = register("anthracite_ore",
@@ -116,7 +124,17 @@ public final class ModBlocks {
             new KarbonPortalBlock(BlockBehaviour.Properties.of().noCollission().strength(-1.0f).sound(SoundType.GLASS)
                     .lightLevel(state -> 11).pushReaction(PushReaction.BLOCK).noLootTable()));
 
+    public static final Block PERM_PORTAL = Registry.register(BuiltInRegistries.BLOCK, ErdgeschichteMod.id("perm_portal"),
+            new PermPortalBlock(BlockBehaviour.Properties.of().noCollission().strength(-1.0f).sound(SoundType.GLASS)
+                    .lightLevel(state -> 11).pushReaction(PushReaction.BLOCK).noLootTable()));
+
     private ModBlocks() {}
+
+    private static Block crinoid() {
+        Block b = register("crinoid", new SeagrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.SEAGRASS)));
+        CUTOUT.add(b);
+        return b;
+    }
 
     /** Alle Blöcke eines Holzes. */
     public record WoodSet(String type, Block log, Block strippedLog, Block wood, Block strippedWood,
