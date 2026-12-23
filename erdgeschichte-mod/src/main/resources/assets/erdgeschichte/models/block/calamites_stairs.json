@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "erdgeschichte:block/calamites_planks",
-    "top": "erdgeschichte:block/calamites_planks",
-    "side": "erdgeschichte:block/calamites_planks"
-  }
-}

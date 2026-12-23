@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "erdgeschichte:sigillaria_log",
-    "erdgeschichte:stripped_sigillaria_log",
-    "erdgeschichte:sigillaria_wood",
-    "erdgeschichte:stripped_sigillaria_wood"
-  ]
-}

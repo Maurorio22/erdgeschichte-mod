@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column_horizontal",
-  "textures": {
-    "end": "erdgeschichte:block/psaronius_log_top",
-    "side": "erdgeschichte:block/psaronius_log"
-  }
-}

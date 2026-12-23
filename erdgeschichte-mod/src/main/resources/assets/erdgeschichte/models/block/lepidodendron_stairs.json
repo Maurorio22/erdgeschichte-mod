@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "erdgeschichte:block/lepidodendron_planks",
-    "top": "erdgeschichte:block/lepidodendron_planks",
-    "side": "erdgeschichte:block/lepidodendron_planks"
-  }
-}

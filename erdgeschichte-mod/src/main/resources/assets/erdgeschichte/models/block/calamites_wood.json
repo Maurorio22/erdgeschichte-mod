@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column",
-  "textures": {
-    "end": "erdgeschichte:block/calamites_stem",
-    "side": "erdgeschichte:block/calamites_stem"
-  }
-}
