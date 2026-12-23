@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "erdgeschichte:block/seed_fern_leaves"
+  }
+}

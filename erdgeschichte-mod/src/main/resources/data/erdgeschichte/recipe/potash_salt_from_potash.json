@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "erdgeschichte:potash"
+    }
+  },
+  "result": {
+    "id": "erdgeschichte:potash_salt",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "erdgeschichte:block/stripped_lepidodendron_log"
+    },
+    "axis=z": {
+      "model": "erdgeschichte:block/stripped_lepidodendron_log_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "erdgeschichte:block/stripped_lepidodendron_log_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

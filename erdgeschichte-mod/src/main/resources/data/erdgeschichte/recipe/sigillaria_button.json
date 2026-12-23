@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    {
+      "item": "erdgeschichte:sigillaria_planks"
+    }
+  ],
+  "result": {
+    "id": "erdgeschichte:sigillaria_button",
+    "count": 1
+  }
+}

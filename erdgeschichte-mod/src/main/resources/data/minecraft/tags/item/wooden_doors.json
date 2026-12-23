@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "erdgeschichte:sigillaria_door",
+    "erdgeschichte:lepidodendron_door",
+    "erdgeschichte:calamites_door"
+  ]
+}

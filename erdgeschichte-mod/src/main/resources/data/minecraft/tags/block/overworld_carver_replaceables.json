@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "erdgeschichte:shale",
+    "erdgeschichte:carboniferous_sandstone",
+    "erdgeschichte:root_soil",
+    "erdgeschichte:carboniferous_limestone",
+    "erdgeschichte:tillite"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right",
+  "textures": {
+    "top": "erdgeschichte:block/calamites_door_top",
+    "bottom": "erdgeschichte:block/calamites_door_bottom"
+  }
+}

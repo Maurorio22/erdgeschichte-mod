@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "erdgeschichte:block/seed_fern_log_top",
+    "side": "erdgeschichte:block/seed_fern_log"
+  }
+}

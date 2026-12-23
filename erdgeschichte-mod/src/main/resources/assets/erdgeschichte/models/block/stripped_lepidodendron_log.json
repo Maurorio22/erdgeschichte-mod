@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "erdgeschichte:block/stripped_lepidodendron_log_top",
+    "side": "erdgeschichte:block/stripped_lepidodendron_log"
+  }
+}

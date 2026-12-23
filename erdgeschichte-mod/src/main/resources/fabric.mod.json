@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "erdgeschichte",
+  "version": "${version}",
+  "name": "Erdgeschichte",
+  "description": "Bringt die Erdgeschichte nach Minecraft: Karbon-Dimension mit eigenen Biomen, Bäumen, Mobs und Gesteinen.",
+  "authors": [
+    "du"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.erdgeschichte.ErdgeschichteMod"
+    ],
+    "client": [
+      "com.erdgeschichte.ErdgeschichteClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "accessWidener": "erdgeschichte.accesswidener"
+}

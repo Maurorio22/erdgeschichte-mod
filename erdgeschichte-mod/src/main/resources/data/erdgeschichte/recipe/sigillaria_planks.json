@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "erdgeschichte:sigillaria_logs"
+    }
+  ],
+  "result": {
+    "id": "erdgeschichte:sigillaria_planks",
+    "count": 4
+  }
+}
