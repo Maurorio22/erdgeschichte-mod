@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "erdgeschichte:raw_lead_zinc"
+  },
+  "result": {
+    "id": "erdgeschichte:lead_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

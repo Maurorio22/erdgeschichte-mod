@@ -20,6 +20,8 @@
     "monster": [],
     "creature": [],
     "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
     "water_creature": [],
     "water_ambient": [
       {
@@ -41,9 +43,7 @@
         "maxCount": 2
       }
     ],
-    "misc": [],
-    "axolotls": [],
-    "underground_water_creature": []
+    "misc": []
   },
   "spawn_costs": {},
   "carvers": {
@@ -93,5 +93,6 @@
       "erdgeschichte:crinoid_patch"
     ],
     []
-  ]
+  ],
+  "creature_spawn_probability": 0.2
 }

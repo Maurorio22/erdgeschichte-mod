@@ -19,31 +19,31 @@
   "spawners": {
     "monster": [
       {
-        "type": "minecraft:spider",
-        "weight": 100,
-        "minCount": 4,
-        "maxCount": 4
+        "type": "erdgeschichte:dimetrodon",
+        "weight": 30,
+        "minCount": 1,
+        "maxCount": 2
       },
       {
-        "type": "minecraft:zombie",
-        "weight": 95,
-        "minCount": 4,
-        "maxCount": 4
-      },
-      {
-        "type": "minecraft:skeleton",
-        "weight": 100,
-        "minCount": 4,
-        "maxCount": 4
-      },
-      {
-        "type": "minecraft:creeper",
-        "weight": 100,
-        "minCount": 4,
-        "maxCount": 4
+        "type": "erdgeschichte:gorgonopsid",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
       }
     ],
     "creature": [
+      {
+        "type": "erdgeschichte:edaphosaurus",
+        "weight": 12,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "erdgeschichte:dicynodont",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 3
+      },
       {
         "type": "erdgeschichte:arthropleura",
         "weight": 6,
@@ -58,11 +58,11 @@
       }
     ],
     "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
     "water_creature": [],
     "water_ambient": [],
-    "misc": [],
-    "axolotls": [],
-    "underground_water_creature": []
+    "misc": []
   },
   "spawn_costs": {},
   "carvers": {
@@ -117,5 +117,6 @@
       "erdgeschichte:club_moss_patch"
     ],
     []
-  ]
+  ],
+  "creature_spawn_probability": 0.2
 }

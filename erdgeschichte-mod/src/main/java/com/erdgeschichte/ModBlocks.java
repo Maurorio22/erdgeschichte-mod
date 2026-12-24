@@ -112,6 +112,9 @@ public final class ModBlocks {
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.CALCITE)));
     /** Seelilie (Crinoide): Unterwasserpflanze, verhält sich wie Seegras. */
     public static final Block CRINOID = crinoid();
+    /** Blei-Zink-Erz (Galenit und Sphalerit): entsteht in der Overworld in Erzgängen. */
+    public static final Block LEAD_ZINC_ORE = register("lead_zinc_ore",
+            new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)));
     public static final Block TILLITE = register("tillite",
             new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COBBLESTONE)));
     public static final Block ANTHRACITE_ORE = register("anthracite_ore",

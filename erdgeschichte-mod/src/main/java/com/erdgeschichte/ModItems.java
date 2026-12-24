@@ -7,6 +7,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
+import com.erdgeschichte.item.EraCardItem;
 import net.minecraft.world.item.BoneMealItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
@@ -33,6 +34,15 @@ public final class ModItems {
     public static final Item PLANT_FOSSIL = item("plant_fossil");
     /** Chitin: Panzerreste der Riesengliederfüßer (Dünger). */
     public static final Item CHITIN = item("chitin");
+    // Blei-Zink-Erz
+    public static final Item RAW_LEAD_ZINC = item("raw_lead_zinc");
+    public static final Item LEAD_INGOT = item("lead_ingot");
+    public static final Item ZINC_INGOT = item("zinc_ingot");
+    // Inventarkarten der Erdzeitalter
+    public static final Item KARBON_CARD = Registry.register(BuiltInRegistries.ITEM, ErdgeschichteMod.id("karbon_card"),
+            new EraCardItem("karbon", new Item.Properties().stacksTo(1)));
+    public static final Item PERM_CARD = Registry.register(BuiltInRegistries.ITEM, ErdgeschichteMod.id("perm_card"),
+            new EraCardItem("perm", new Item.Properties().stacksTo(1)));
     public static final Item SALT = item("salt");
     /** Kalidünger: wirkt wie Knochenmehl. */
     public static final Item POTASH = Registry.register(BuiltInRegistries.ITEM, ErdgeschichteMod.id("potash"),
@@ -57,6 +67,22 @@ public final class ModItems {
             new SpawnEggItem(ModEntities.EURYPTERID, 0x7A5C34, 0xC9A45E, new Item.Properties()));
     public static final Item ICHTHYOSTEGA_SPAWN_EGG = egg("ichthyostega_spawn_egg",
             new SpawnEggItem(ModEntities.ICHTHYOSTEGA, 0x5C6B3A, 0xB5A060, new Item.Properties()));
+    public static final Item XENACANTHUS_BUCKET = egg("xenacanthus_bucket",
+            new MobBucketItem(ModEntities.XENACANTHUS, Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+    public static final Item HYLONOMUS_SPAWN_EGG = egg("hylonomus_spawn_egg",
+            new SpawnEggItem(ModEntities.HYLONOMUS, 0x6B5A2E, 0xC9B26A, new Item.Properties()));
+    public static final Item PULMONOSCORPIUS_SPAWN_EGG = egg("pulmonoscorpius_spawn_egg",
+            new SpawnEggItem(ModEntities.PULMONOSCORPIUS, 0x3A2A1C, 0xC08A48, new Item.Properties()));
+    public static final Item XENACANTHUS_SPAWN_EGG = egg("xenacanthus_spawn_egg",
+            new SpawnEggItem(ModEntities.XENACANTHUS, 0x4A5E4A, 0xA8B08A, new Item.Properties()));
+    public static final Item DIMETRODON_SPAWN_EGG = egg("dimetrodon_spawn_egg",
+            new SpawnEggItem(ModEntities.DIMETRODON, 0x7A3B2A, 0xD9A05A, new Item.Properties()));
+    public static final Item GORGONOPSID_SPAWN_EGG = egg("gorgonopsid_spawn_egg",
+            new SpawnEggItem(ModEntities.GORGONOPSID, 0x5A4B3A, 0xE0D2AE, new Item.Properties()));
+    public static final Item EDAPHOSAURUS_SPAWN_EGG = egg("edaphosaurus_spawn_egg",
+            new SpawnEggItem(ModEntities.EDAPHOSAURUS, 0x6F7A3A, 0xC8A050, new Item.Properties()));
+    public static final Item DICYNODONT_SPAWN_EGG = egg("dicynodont_spawn_egg",
+            new SpawnEggItem(ModEntities.DICYNODONT, 0x8A7A5A, 0xB5503A, new Item.Properties()));
     public static final Item TRILOBITE_SPAWN_EGG = egg("trilobite_spawn_egg",
             new SpawnEggItem(ModEntities.TRILOBITE, 0x5A4C36, 0xB59B6A, new Item.Properties()));
     public static final Item ORTHOCERAS_SPAWN_EGG = egg("orthoceras_spawn_egg",
@@ -88,6 +114,8 @@ public final class ModItems {
         FuelRegistry.INSTANCE.add(ModBlocks.HARD_COAL, 16000);
         EXTRA.add(SPORES);
         EXTRA.add(POTASH);
+        EXTRA.add(KARBON_CARD);
+        EXTRA.add(PERM_CARD);
         EXTRA.add(GEOLOGIST_HAMMER);
 
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, TAB, FabricItemGroup.builder()

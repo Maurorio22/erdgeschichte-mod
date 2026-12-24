@@ -51,6 +51,16 @@ The artifact is a ZIP containing the built JAR(s). Extract it and place the mod 
 - **Portal:** Rahmen aus Kohleblöcken (auch Steinkohle), innen 2x3 bis 21x21 wie beim Netherportal, Rechtsklick mit einer Uhr entzündet es.
   Gegenportal wird automatisch gesucht oder gebaut (Kohleblock-Rahmen auf Sandsteinplattform).
 
+## Neu in 0.9.0
+- **Inventarkarten** (`karbon_card`, `perm_card`): Tooltip mit Zeitspanne und Kurzbeschreibung, Rechtsklick gibt alle Eckdaten im Chat aus.
+  Rezepte: Papier + Kohleblock bzw. Papier + Steinsalz; je eine liegt außerdem in der Truhe des Geologenhauses.
+- **Keine Vanilla-Mobs mehr** in den Karbon- und Perm-Biomen (weder friedlich noch feindlich, weder Land noch Wasser).
+- **Neue Mobs Karbon:** Hylonomus (friedlich), Pulmonoscorpius (Riesenskorpion, feindlich, vergiftet), Xenacanthus (Süßwasserhai, feindlich, mit Eimer).
+- **Neue Mobs Perm:** Dimetrodon und Gorgonopside (feindlich), Edaphosaurus und Dicynodont (friedlich).
+  Die Vierbeiner entstehen aus einem Baukasten (`client/BeastSpec.java`), neue Tiere brauchen nur neue Maße und eine Textur.
+- **Blei-Zink-Erz** in der Overworld als Erzgang (`LeadZincVeinFeature`: steil einfallende, nach den Rändern auslaufende Gangfläche mit Calcit als Gangart).
+  Gibt rohes Erz; im Ofen Bleibarren, im Schmelzofen Zinkbarren.
+
 ## Neu in 0.8.0
 - **Perm-Dimension** (`erdgeschichte:perm`): Portal aus Steinsalz-Blöcken (Rahmen wie Netherportal, innen 2x3 bis 21x21), entzündet mit einer Uhr.
   Die Portal-Logik ist jetzt allgemein (`portal/EraPortals.java`), weitere Zeitalter brauchen nur einen neuen Eintrag.
